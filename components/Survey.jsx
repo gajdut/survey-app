@@ -177,7 +177,7 @@ export default function Survey(){
       {step===-1&&!done&&<div style={{textAlign:"center"}}>
         <div style={{fontSize:44,marginBottom:12,cursor:"pointer",userSelect:"none"}} onClick={handleTitleTap}>🧠</div>
         <h1 style={{color:"#fff",fontSize:24,fontWeight:800,margin:"0 0 16px",lineHeight:1.25}}>Тривожність × Резильєнтність</h1>
-        <p style={{color:"rgba(255,255,255,0.85)",fontSize:13,lineHeight:1.7,margin:"0 auto 12px",maxWidth:340}}>Привіт! Я Катерина — студентка психологічного факультету КНУ імені Тараса Шевченка і ведучу подкаст «Людині потрібна людина».</p>
+        <p style={{color:"rgba(255,255,255,0.85)",fontSize:13,lineHeight:1.7,margin:"0 auto 12px",maxWidth:340}}>Привіт! Я Катя Гайдут — студентка психологічного факультету КНУ імені Тараса Шевченка і ведуча подкасту «Людині потрібна людина».</p>
         <p style={{color:"rgba(255,255,255,0.75)",fontSize:13,lineHeight:1.7,margin:"0 auto 28px",maxWidth:340}}>Зараз я пишу курсову про тривожність та резильєнтність студентів і хочу провести власне дослідження. Анкета анонімна, займає 5–7 хвилин. Дякую!</p>
         <div style={{display:"flex",gap:16,justifyContent:"center",marginBottom:28}}>
           {[["28","питань"],["5–7","хвилин"],["100%","анонімно"]].map(([n,l])=><div key={l} style={{textAlign:"center"}}><div style={{fontSize:22,fontWeight:800,color:"#a78bfa",fontFamily:FM}}>{n}</div><div style={{fontSize:11,color:"rgba(255,255,255,0.75)"}}>{l}</div></div>)}
